@@ -1,0 +1,111 @@
+.container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #99b8e6;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.profile-card {
+  background-color: #b8d2ef;
+  width: 340px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.profile-pic-placeholder {
+  width: 110px;
+  height: 110px;
+  background-color: #e4e6eb;
+  font-size: 55px;
+  line-height: 110px;
+  border-radius: 50%;
+  margin: 0 auto 20px auto;
+}
+
+.student-name {
+  margin: 10px 0 5px 0;
+  color: #2e4257;
+}
+
+.student-id {
+  margin: 0 0 15px 0;
+  color: #65676b;
+  font-size: 14px;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #3d6bde;
+  margin: 15px 0;
+}
+
+.detail-item {
+  font-size: 16px;
+  margin: 10px 0;
+  color: #333333;
+  text-align: left;
+  padding-left: 15px;
+}
+
+.edit-form {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.edit-form label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #08045e;
+}
+
+.edit-form input {
+  padding: 8px;
+  border: 1px solid #ccd0d5;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.action-btn {
+  margin-top: 15px;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: opacity 0.2s;
+}
+.uploaded-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.file-input {
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.edit-btn {
+  background-color: #007fff;
+}
+
+.save-btn {
+  background-color: #28a745;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}
